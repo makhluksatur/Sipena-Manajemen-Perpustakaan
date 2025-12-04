@@ -10,6 +10,7 @@ class UserSeeder extends Seeder
 {
     public function run(): void
     {
+        // 1. Akun ADMIN
         User::create([
             'name' => 'Administrator Sipena',
             'email' => 'admin@sipena.com',
@@ -19,8 +20,9 @@ class UserSeeder extends Seeder
             'address' => 'Kantor Pusat'
         ]);
 
+        // 2. Akun PEGAWAI
         User::create([
-            'name' => 'Petugas Sipena',
+            'name' => 'Petugas Sirkulasi',
             'email' => 'petugas@sipena.com',
             'password' => Hash::make('password123'),
             'role' => 'pegawai',
@@ -28,6 +30,7 @@ class UserSeeder extends Seeder
             'address' => 'Meja Depan'
         ]);
 
+        // 3. Akun MAHASISWA (Contoh)
         User::create([
             'name' => 'A. Alya',
             'email' => 'dial@unhas.ac.id',

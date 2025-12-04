@@ -11,9 +11,11 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        // Panggil seeder-seeder yang sudah dipisah tadi
         $this->call([
             UserSeeder::class,
             BookSeeder::class,
+            // Nanti bisa tambah lagi, misal: CategorySeeder::class
         ]);
     }
 }

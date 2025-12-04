@@ -9,27 +9,28 @@
 </head>
 
 <body class="font-sans antialiased">
+
     @include('layouts.navigation')
 
     <main>
         {{ $slot }}
     </main>
     
-<script>
-    function markNotificationsAsRead() {
-        fetch("{{ route('notifications.markRead') }}", {
-            method: "POST",
-            headers: {
-                "X-CSRF-TOKEN": "{{ csrf_token() }}",
-                "Accept": "application/json"
-            },
-        })
-        .then(res => res.json())
-        .then(data => {
-            console.log("Notifikasi dibaca:", data);
-        });
-    }
-</script>
+    <script>
+        function markNotificationsAsRead() {
+            fetch("{{ route('notifications.markRead') }}", {
+                method: "POST",
+                headers: {
+                    "X-CSRF-TOKEN": "{{ csrf_token() }}",
+                    "Accept": "application/json"
+                },
+            })
+            .then(res => res.json())
+            .then(data => {
+                console.log("Notifikasi dibaca:", data);
+            });
+        }
+    </script>
     
 </body>
 </html>

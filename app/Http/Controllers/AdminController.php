@@ -16,7 +16,6 @@ class AdminController extends Controller
         $totalBuku = Book::count();
         $totalUser = User::where('role', 'mahasiswa')->count();
         $totalPinjam = Loan::where('status', 'dipinjam')->count();
-        
         $totalDenda = Loan::where('denda', '>', 0)->sum('denda');
 
         $loansPerMonth = Loan::select(
@@ -25,7 +24,7 @@ class AdminController extends Controller
             )
             ->whereYear('tgl_pinjam', date('Y'))
             ->groupBy('month')
-            ->pluck('total', 'month') 
+            ->pluck('total', 'month')
             ->toArray();
 
         $chartData = collect([]);

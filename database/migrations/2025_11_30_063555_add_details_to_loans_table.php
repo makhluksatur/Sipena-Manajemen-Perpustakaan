@@ -12,7 +12,7 @@ return new class extends Migration
             if (!Schema::hasColumn('loans', 'tgl_kembali')) {
                 $table->date('tgl_kembali')->nullable()->after('tgl_jatuh_tempo');
             }
-            
+    
             if (!Schema::hasColumn('loans', 'denda')) {
                 $table->integer('denda')->default(0)->after('status');
             }

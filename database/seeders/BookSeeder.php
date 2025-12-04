@@ -43,9 +43,10 @@ class BookSeeder extends Seeder
                 'stok' => 20,
                 'average_rating' => 5.0,
                 'cover' => null,
-                'max_hari_pinjam' => 5, 
-                'denda_per_hari' => 2000, 
+                'max_hari_pinjam' => 5, // Buku IT cepat kembali
+                'denda_per_hari' => 2000, // Denda lebih mahal
             ],
+            // ... Tambahkan buku lainnya sebanyak yang Anda mau di sini ...
         ];
 
         foreach($books as $book) {

@@ -22,7 +22,6 @@
         selectedBookId: null,
         selectedBook: null,
 
-        // Fungsi yang dijalankan saat buku dipilih
         selectBook(id) {
             this.selectedBookId = id;
             if (id) {
@@ -52,6 +51,7 @@
                     @csrf
                     
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        
                         <div class="md:col-span-1 space-y-6">
                             <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2 flex items-center gap-2">
                                 <i class="fa-solid fa-user-tag text-gray-500"></i> Detail Peminjam
@@ -82,7 +82,7 @@
                         </div>
 
                         <div class="md:col-span-1 space-y-6">
-                             <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2 flex items-center gap-2">
+                            <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2 flex items-center gap-2">
                                 <i class="fa-solid fa-circle-info text-gray-500"></i> Informasi Transaksi
                             </h3>
 
@@ -93,7 +93,7 @@
 
                             <div x-show="selectedBook" x-transition class="bg-blue-50 p-4 rounded-xl border border-blue-200" style="display: none;">
                                 <h4 class="font-bold text-blue-800 mb-2 flex items-center gap-2">
-                                    <i class="fa-solid fa-list-check"></i> Aturan Pinjam
+                                    <i class="fa-solid fa-list-check"></i> Aturan Peminjaman Buku
                                 </h4>
                                 <ul class="text-sm text-blue-700 space-y-1">
                                     <li class="flex justify-between">

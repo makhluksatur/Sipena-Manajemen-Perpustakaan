@@ -20,11 +20,9 @@ return new class extends Migration
             $table->string('kategori'); 
             $table->integer('stok')->default(0);
             $table->string('cover')->nullable(); 
-            
             $table->integer('max_hari_pinjam')->default(7); 
             $table->decimal('denda_per_hari', 10, 2)->default(1000); 
-            
-            $table->timestamps();
+            $table->timestamps(); 
         });
     }
 

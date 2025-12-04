@@ -31,11 +31,17 @@ class Kernel extends HttpKernel
         ],
     ];
 
+    /**
+     * Route middleware.
+     * Bisa dipanggil per route menggunakan key-nya, misal 'auth' atau 'check.fine'.
+     */
     protected $routeMiddleware = [
         'role' => \App\Http\Middleware\RoleMiddleware::class,
         'auth' => \App\Http\Middleware\Authenticate::class,
         'guest' => \App\Http\Middleware\RedirectIfAuthenticated::class,
         'verified' => \Illuminate\Auth\Middleware\EnsureEmailIsVerified::class,
+
+        // Middleware custom: Cek denda mahasiswa
         'check.fine' => \App\Http\Middleware\CheckFine::class,
     ];
 }

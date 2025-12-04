@@ -9,7 +9,7 @@ return new class extends Migration
         public function up()
     {
         Schema::table('books', function (Blueprint $table) {
-            $table->text('deskripsi')->nullable()->after('penerbit'); // Atau setelah kolom yang sesuai
+            $table->text('deskripsi')->nullable()->after('penerbit'); 
         });
     }
 

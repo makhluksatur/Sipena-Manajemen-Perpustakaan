@@ -15,10 +15,10 @@
         }
     </style>
 </head>
-
 <body class="bg-pattern h-screen flex items-center justify-center p-4">
 
     <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-8 md:p-12 rounded-3xl shadow-2xl w-full max-w-md text-center text-white relative overflow-hidden">
+        
         <div class="absolute -top-10 -left-10 w-32 h-32 bg-blue-500 rounded-full blur-[80px] opacity-50"></div>
         <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-purple-500 rounded-full blur-[80px] opacity-50"></div>
 
@@ -71,5 +71,6 @@
             </p>
         </div>
     </div>
+
 </body>
 </html>

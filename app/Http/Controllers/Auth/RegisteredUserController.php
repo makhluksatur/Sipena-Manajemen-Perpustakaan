@@ -44,6 +44,7 @@ class RegisteredUserController extends Controller
             'name' => $request->name,
             'email' => $request->email,
             'password' => Hash::make($request->password),
+            // PERUBAHAN 2: Paksa Role jadi Mahasiswa
             'role' => 'mahasiswa', 
         ]);
 

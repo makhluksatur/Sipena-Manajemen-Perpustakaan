@@ -12,6 +12,7 @@
                 @method('PUT') 
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    
                     <div class="mb-4 col-span-2">
                         <label for="judul" class="block text-sm font-bold mb-2 text-gray-700">Judul Buku <span class="text-red-500">*</span></label>
                         <input type="text" id="judul" name="judul" value="{{ old('judul', $book->judul) }}" 
@@ -31,7 +32,6 @@
                             <p class="text-red-500 text-xs italic mt-1">{{ $message }}</p>
                         @enderror
                     </div>
-
                     <div class="mb-4">
                         <label for="penulis" class="block text-sm font-bold mb-2 text-gray-700">Penulis <span class="text-red-500">*</span></label>
                         <input type="text" id="penulis" name="penulis" value="{{ old('penulis', $book->penulis) }}" 
@@ -55,7 +55,7 @@
                     <div class="mb-4">
                         <label for="kategori" class="block text-sm font-bold mb-2 text-gray-700">Kategori</label>
                         <select id="kategori" name="kategori" class="w-full rounded shadow-sm focus:border-blue-500 focus:ring-blue-500 
-                                @error('kategori') border-red-500 @else border-gray-300 @enderror">
+                                 @error('kategori') border-red-500 @else border-gray-300 @enderror">
                             @php
                                 $categories = ['Teknologi', 'Fiksi', 'Sains', 'Bisnis', 'Komedi', 'Romance', 'Lainnya'];
                             @endphp
@@ -120,6 +120,7 @@
                             <img src="{{ asset('storage/' . $book->cover) }}" class="h-24 w-auto rounded mt-1 shadow-md object-cover">
                         @endif
                     </div>
+                    
                 </div>
 
                 <div class="flex justify-end gap-2 mt-6 border-t pt-4">
@@ -127,6 +128,7 @@
                     <button type="submit" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition font-semibold">Update Buku</button>
                 </div>
             </form>
+
         </div>
     </div>
 </div>

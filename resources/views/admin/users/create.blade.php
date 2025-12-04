@@ -9,6 +9,7 @@
                 
                 <form action="{{ route('users.store') }}" method="POST">
                     @csrf
+                    
                     <div class="mb-4">
                         <label class="block text-gray-700 text-sm font-bold mb-2">Nama Lengkap</label>
                         <input type="text" name="name" class="w-full border-gray-300 rounded shadow-sm focus:ring-blue-500 focus:border-blue-500" required>
@@ -38,6 +39,7 @@
                         <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Simpan User</button>
                     </div>
                 </form>
+
             </div>
         </div>
     </div>

@@ -11,6 +11,7 @@ return new class extends Migration
      */
     public function up(): void
     {
+        // 1. Tabel Users (dengan Role Admin/Pegawai/Mahasiswa)
         Schema::create('users', function (Blueprint $table) {
             $table->id();
             $table->string('name');
@@ -18,6 +19,7 @@ return new class extends Migration
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             
+            // Tambahan kolom untuk Sipena
             $table->enum('role', ['admin', 'pegawai', 'mahasiswa'])->default('mahasiswa');
             $table->string('phone')->nullable();
             $table->text('address')->nullable();
@@ -26,12 +28,14 @@ return new class extends Migration
             $table->timestamps();
         });
 
+        // 2. Tabel Token Reset Password (Bawaan Laravel)
         Schema::create('password_reset_tokens', function (Blueprint $table) {
             $table->string('email')->primary();
             $table->string('token');
             $table->timestamp('created_at')->nullable();
         });
 
+        // 3. Tabel Sessions (Bawaan Laravel)
         Schema::create('sessions', function (Blueprint $table) {
             $table->string('id')->primary();
             $table->foreignId('user_id')->nullable()->index();

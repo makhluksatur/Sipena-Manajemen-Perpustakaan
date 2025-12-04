@@ -9,7 +9,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>body { font-family: 'Inter', sans-serif; }</style>
 </head>
-
 <body class="bg-gray-50 text-gray-800 antialiased">
 
     <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
@@ -44,7 +43,6 @@
                     {{ session('success') }}
                 </div>
             @endif
-
             @if(session('error'))
                 <div class="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded shadow-sm">
                     {{ session('error') }}
@@ -52,6 +50,7 @@
             @endif
 
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                
                 <div class="md:col-span-4 lg:col-span-3">
                     <div class="bg-white p-2 rounded-xl shadow-lg border border-gray-100">
                         <div class="aspect-[2/3] overflow-hidden rounded-lg bg-gray-200 relative group">
@@ -74,6 +73,7 @@
                 </div>
 
                 <div class="md:col-span-8 lg:col-span-9 space-y-6">
+                    
                     <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
                         <div class="flex flex-col md:flex-row justify-between items-start gap-4">
                             <div>
@@ -131,6 +131,7 @@
                     </div>
 
                     <div class="bg-blue-50 p-6 rounded-2xl border border-blue-100 flex flex-col md:flex-row justify-between items-center gap-4">
+                        
                         <div>
                             @guest
                                 <h4 class="font-bold text-blue-900 text-lg">Tertarik membaca buku ini?</h4>
@@ -173,7 +174,6 @@
                                         </button>
                                     </form>
                                 @endif
-
                             @elseif(Auth::check())
                                 <button disabled class="bg-gray-300 text-gray-500 font-bold py-3 px-6 rounded-xl cursor-not-allowed border border-gray-400">
                                     Admin/Pegawai Mode
@@ -230,11 +230,12 @@
                                 </div>
                             @empty
                                 <div class="text-center py-8">
-                                    <p class="text-gray-400 italic">Belum ada ulasan.</p>
+                                    <p class="italic text-gray-400">Belum ada ulasan.</p>
                                 </div>
                             @endforelse
                         </div>
                     </div>
+
                 </div>
             </div>
         </div>

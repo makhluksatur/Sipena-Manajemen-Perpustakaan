@@ -9,7 +9,8 @@
                 
                 <form action="{{ route('users.update', $user->id) }}" method="POST">
                     @csrf
-                    @method('PUT') 
+                    @method('PUT')
+                    
                     <div class="mb-4">
                         <label class="block text-gray-700 text-sm font-bold mb-2">Nama Lengkap</label>
                         <input type="text" name="name" value="{{ $user->name }}" class="w-full border-gray-300 rounded shadow-sm" required>
@@ -40,6 +41,7 @@
                         <button type="submit" class="bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700">Update User</button>
                     </div>
                 </form>
+
             </div>
         </div>
     </div>

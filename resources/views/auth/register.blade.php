@@ -8,6 +8,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Inter', sans-serif; }
+        /* Background Pattern sama dengan Login */
         .bg-pattern {
             background-color: #0f172a;
             background-image: radial-gradient(#1e293b 1px, transparent 1px);
@@ -15,7 +16,6 @@
         }
     </style>
 </head>
-
 <body class="bg-pattern min-h-screen flex items-center justify-center p-4 overflow-y-auto">
 
     <div class="bg-white/10 backdrop-blur-lg border border-white/20 p-8 md:p-10 rounded-3xl shadow-2xl w-full max-w-md text-center text-white relative overflow-hidden my-8">
@@ -78,5 +78,6 @@
             <a href="{{ route('portal') }}" class="text-blue-400 hover:text-blue-300 font-bold underline transition">Masuk disini</a>
         </p>
     </div>
+
 </body>
 </html>
